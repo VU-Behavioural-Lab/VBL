@@ -64,6 +64,44 @@
     </details>
     <details class="faq-item">
       <summary>
+        <span class="q">What is a Deception-Free lab, and can I conduct a study involving deception here?</span>
+        <span class="chev" aria-hidden="true"></span>
+      </summary>
+      <div class="a">
+        <p>
+        A deception-free lab is a research environment in which participants must not be deliberately misled about the study, its procedures, who or what they are interacting with, or how outcomes and payments are determined. Studies involving deception <strong>cannot be conducted in TR-K2-E01.</strong> If deception is necessary for your research, it can be conducted in other VBL labs.
+        </p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>
+        <span class="q">What counts as deception?</span>
+        <span class="chev" aria-hidden="true"></span>
+      </summary>
+      <div class="a">
+        <p>Deception may include:</p>
+        <ul>
+          <li>Providing participants with false information.</li>
+          <li>Misrepresenting payment or reward rules.</li>
+          <li>
+            Misleading participants into believing they are interacting with a real
+            person when they are actually interacting with a computer, a prerecorded
+            response, or a confederate.
+          </li>
+          <li>
+            Withholding important information in a way that creates a false
+            understanding of the study or prevents informed participation.
+          </li>
+        </ul>
+        <p>
+          Researchers do not need to disclose every hypothesis or experimental detail
+          in advance, provided that the information given to participants is not
+          deliberately misleading.
+        </p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>
         <span class="q">Will my study be deactivated if there are no new time slots?</span>
         <span class="chev" aria-hidden="true"></span>
       </summary>
